@@ -4,10 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "socialwarden"
-version = "0.1.0"
+version = "0.2.0"
 description = "The agent that watches your social presence."
 readme = "README.md"
 requires-python = ">=3.10"
+keywords = ["socialwarden", "agent", "mcp", "cli", "local-first"]
 license = { text = "MIT" }
 authors = [{ name = "Vaibhav Kapoor" }]
 
@@ -16,3 +17,8 @@ socialwarden = "socialwarden.cli:main"
 
 [tool.setuptools]
 packages = ["socialwarden"]
+
+[project.urls]
+Homepage = "https://thevaibhavkapoor.github.io/socialwarden/"
+Repository = "https://github.com/TheVaibhavKapoor/socialwarden"
+Issues = "https://github.com/TheVaibhavKapoor/socialwarden/issues"
