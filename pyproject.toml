@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "socialwarden"
+version = "0.1.0"
+description = "The agent that watches your social presence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Vaibhav Kapoor" }]
+
+[project.scripts]
+socialwarden = "socialwarden.cli:main"
+
+[tool.setuptools]
+packages = ["socialwarden"]
